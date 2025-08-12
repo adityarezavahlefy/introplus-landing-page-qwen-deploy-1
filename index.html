@@ -1,0 +1,384 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Intro+ | B2B Outbound Marketing System</title>
+  <!-- Tailwind CSS CDN -->
+  <script src="https://cdn.tailwindcss.com"></script>
+  <script>
+    tailwind.config = {
+      theme: {
+        extend: {
+          colors: {
+            primary: '#1ac8db',
+            accent: '#6ce5e8',
+            'dark-bg': '#0f1a24'
+          },
+          fontFamily: {
+            sans: ['Montserrat', 'sans-serif']
+          },
+          boxShadow: {
+            '3d': '0 25px 50px -12px rgba(26, 200, 219, 0.18)',
+            'card': '0 15px 35px -10px rgba(0, 0, 0, 0.1), 0 5px 15px -5px rgba(0, 0, 0, 0.08)'
+          }
+        }
+      }
+    }
+  </script>
+  <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;500;600;700;800&display=swap" rel="stylesheet"/>
+  <style>
+    body {
+      font-family: 'Montserrat', sans-serif;
+      background-color: #ffffff;
+    }
+    .hover-glow {
+      transition: all 0.5s cubic-bezier(0.25, 0.8, 0.25, 1);
+    }
+    .hover-glow:hover {
+      transform: translateY(-8px) scale(1.02);
+      box-shadow: 0 30px 60px -10px rgba(26, 200, 219, 0.25);
+    }
+    .floating {
+      animation: float 6s ease-in-out infinite;
+    }
+    @keyframes float {
+      0%, 100% { transform: translateY(0); }
+      50% { transform: translateY(-12px); }
+    }
+    .animate-in {
+      opacity: 0;
+      transform: translateY(40px);
+      transition: all 0.9s cubic-bezier(0.2, 0.8, 0.3, 1);
+    }
+    .animate-in.visible {
+      opacity: 1;
+      transform: translateY(0);
+    }
+    .flow-card {
+      background: white;
+      border-radius: 16px;
+      box-shadow: var(--tw-shadow);
+      transition: all 0.4s ease;
+    }
+    .flow-card:hover {
+      transform: translateY(-10px) scale(1.01);
+      box-shadow: 0 25px 50px -12px rgba(26, 200, 219, 0.2);
+    }
+    .btn-primary {
+      background: linear-gradient(135deg, #1ac8db, #6ce5e8);
+      color: white;
+      padding: 14px 36px;
+      border: none;
+      border-radius: 50px;
+      font-weight: 600;
+      font-size: 16px;
+      cursor: pointer;
+      transition: all 0.4s ease;
+      box-shadow: 0 8px 25px rgba(26, 200, 219, 0.35);
+    }
+    .btn-primary:hover {
+      transform: translateY(-4px);
+      box-shadow: 0 14px 35px rgba(26, 200, 219, 0.45);
+    }
+    .section-title {
+      font-size: 2.5rem;
+      font-weight: 800;
+      text-align: center;
+      margin-bottom: 3rem;
+      background: linear-gradient(to right, #000000, #1ac8db);
+      -webkit-background-clip: text;
+      -webkit-text-fill-color: transparent;
+      background-clip: text;
+    }
+    .logo-card {
+      background: rgba(255, 255, 255, 0.1);
+      backdrop-filter: blur(8px);
+      border-radius: 16px;
+      padding: 1rem;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      transition: all 0.3s ease;
+    }
+    .logo-card:hover {
+      transform: scale(1.05);
+      background: rgba(255, 255, 255, 0.15);
+    }
+    .logo-img {
+      max-height: 40px;
+      max-width: 140px;
+      object-fit: contain;
+    }
+    @media (min-width: 768px) {
+      .logo-img {
+        max-height: 50px;
+      }
+    }
+  </style>
+</head>
+<body class="text-gray-800 bg-white">
+
+  <!-- Header -->
+  <header class="flex justify-between items-center p-6 md:p-8 relative z-20">
+    <img 
+      src="https://cdn.durable.co/blocks/1frRZEieegsJFmALryOcoPJjTQXh5lIF7bYonTP5U18sLZPk5Isn9sn9JJQ3H9b5.png" 
+      alt="Intro+" 
+      class="h-10 md:h-12 hover-glow floating" />
+    <a href="https://calendly.com/adityarezavahlefy/15min" class="btn-primary">Let's Talk</a>
+  </header>
+
+  <!-- Hero Section -->
+  <section class="min-h-screen flex items-center justify-center px-6 text-center relative overflow-hidden">
+    <div class="absolute top-20 left-10 w-64 h-64 bg-primary rounded-full opacity-10 blur-3xl"></div>
+    <div class="absolute bottom-20 right-10 w-80 h-80 bg-accent rounded-full opacity-10 blur-3xl"></div>
+    <div class="max-w-5xl mx-auto animate-in relative z-10">
+      <h1 class="text-4xl md:text-6xl font-bold mb-6 leading-tight">
+        Stop Guessing. <span class="text-primary">Start Connecting.</span>
+      </h1>
+      <p class="text-lg md:text-xl mb-10 opacity-90 max-w-3xl mx-auto">
+          A proven B2B outbound marketing system that turns silence into meetings—without the spam, without the noise.
+      </p>
+      <a href="https://calendly.com/adityarezavahlefy/15min" class="btn-primary inline-block">Book Your Free Strategy Call</a>
+    </div>
+  </section>
+
+  <!-- Problem Unaware -->
+  <section class="py-24 px-6 md:px-12 bg-gray-50">
+    <div class="max-w-6xl mx-auto animate-in">
+      <h2 class="section-title">The <span class="text-primary">Silence</span> Problem</h2>
+      <div class="grid md:grid-cols-2 gap-16 items-center">
+        <div>
+          <p class="text-lg mb-6 leading-relaxed">
+            You spend hours crafting the perfect cold email. You hit send… and then? Nothing. No replies. No clicks. Just silence.
+          </p>
+          <p class="text-lg leading-relaxed">
+            That’s the reality for many founders in Indonesia. They try LinkedIn or cold emails, thinking it's a numbers game. But what they don’t realize: <strong>it’s not about volume—it’s about the system</strong>.
+          </p>
+        </div>
+        <div class="bg-white p-8 rounded-2xl shadow-lg flow-card">
+          <h3 class="font-bold text-xl mb-6 text-center">Inbox Activity</h3>
+          <div class="space-y-4">
+            <div class="flex justify-between items-center p-3 bg-gray-50 rounded-lg">
+              <span class="font-medium">Cold Email #1</span>
+              <span class="text-red-500 text-sm">No Open</span>
+            </div>
+            <div class="flex justify-between items-center p-3 bg-gray-50 rounded-lg">
+              <span class="font-medium">Cold Email #2</span>
+              <span class="text-red-500 text-sm">No Open</span>
+            </div>
+            <div class="flex justify-between items-center p-3 bg-gray-50 rounded-lg">
+              <span class="font-medium">Cold Email #3</span>
+              <span class="text-red-500 text-sm">No Open</span>
+            </div>
+          </div>
+          <div class="text-center mt-6">
+            <div class="w-16 h-16 bg-gray-200 rounded-full flex items-center justify-center mx-auto">
+              <svg xmlns="http://www.w3.org/2000/svg" class="h-8 w-8 text-gray-400" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M12 8v4m0 4h.01M21 12a9 9 0 11-18 0 9 9 0 0118 0z" />
+              </svg>
+            </div>
+            <p class="text-sm text-gray-500 mt-2">No engagement detected</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Problem Aware -->
+  <section class="py-24 px-6 md:px-12">
+    <div class="max-w-6xl mx-auto animate-in">
+      <h2 class="section-title">Why Outreach <span class="text-primary">Fails</span></h2>
+      <div class="grid md:grid-cols-3 gap-10">
+        <div class="flow-card p-8 rounded-2xl shadow-lg text-center">
+          <div class="w-16 h-16 bg-primary bg-opacity-10 text-primary rounded-2xl flex items-center justify-center text-2xl font-bold mx-auto mb-5">📧</div>
+          <h3 class="text-xl font-bold mb-3">No Domain Warm-up</h3>
+          <p class="text-gray-600">75% of emails never get read due to poor deliverability and spam filters.</p>
+        </div>
+        <div class="flow-card p-8 rounded-2xl shadow-lg text-center">
+          <div class="w-16 h-16 bg-primary bg-opacity-10 text-primary rounded-2xl flex items-center justify-center text-2xl font-bold mx-auto mb-5">👤</div>
+          <h3 class="text-xl font-bold mb-3">Weak LinkedIn Trust</h3>
+          <p class="text-gray-600">82% of buyers check your profile before replying. No presence = no trust.</p>
+        </div>
+        <div class="flow-card p-8 rounded-2xl shadow-lg text-center">
+          <div class="w-16 h-16 bg-primary bg-opacity-10 text-primary rounded-2xl flex items-center justify-center text-2xl font-bold mx-auto mb-5">🔄</div>
+          <h3 class="text-xl font-bold mb-3">No Follow-up System</h3>
+          <p class="text-gray-600">68% prefer connecting with someone they’ve seen active online—consistently.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Solution: The Intro+ System -->
+  <section class="py-24 px-6 md:px-12 bg-gradient-to-br from-blue-50 via-teal-50 to-cyan-50">
+    <div class="max-w-6xl mx-auto animate-in">
+      <h2 class="section-title">The <span class="text-primary">Intro+</span> System</h2>
+      <div class="bg-white p-8 rounded-2xl shadow-lg flow-card max-w-5xl mx-auto relative overflow-hidden">
+        <div class="flex flex-col md:flex-row items-center justify-between relative">
+          <div class="text-center mb-6 md:mb-0">
+            <div class="w-16 h-16 bg-primary text-white rounded-full flex items-center justify-center text-lg font-bold mx-auto mb-3">1</div>
+            <h3 class="font-bold">LinkedIn Content</h3>
+            <p class="text-sm text-gray-500">Build visibility</p>
+          </div>
+          <div class="hidden md:block w-16 h-1 bg-primary rounded-full relative">
+            <div class="w-4 h-4 bg-primary rounded-full absolute right-0 top-1/2 transform -translate-y-1/2 animate-pulse"></div>
+          </div>
+          <div class="text-center mb-6 md:mb-0">
+            <div class="w-16 h-16 bg-primary text-white rounded-full flex items-center justify-center text-lg font-bold mx-auto mb-3">2</div>
+            <h3 class="font-bold">Cold Outreach</h3>
+            <p class="text-sm text-gray-500">Send to warm leads</p>
+          </div>
+          <div class="hidden md:block w-16 h-1 bg-primary rounded-full relative">
+            <div class="w-4 h-4 bg-primary rounded-full absolute right-0 top-1/2 transform -translate-y-1/2 animate-pulse delay-300"></div>
+          </div>
+          <div class="text-center">
+            <div class="w-16 h-16 bg-accent text-white rounded-full flex items-center justify-center text-lg font-bold mx-auto mb-3">3</div>
+            <h3 class="font-bold">Meeting Booked</h3>
+            <p class="text-sm text-gray-500">Calendly sync</p>
+          </div>
+        </div>
+      </div>
+      <p class="text-center mt-8 text-lg text-gray-700">
+        We layer trust-building with smart outreach to create a <strong>proven system</strong> that converts.
+      </p>
+    </div>
+  </section>
+
+  <!-- Real Results from Real Clients -->
+  <section class="py-28 px-6 md:px-12 bg-dark-bg relative overflow-hidden">
+    <div class="absolute inset-0 bg-gradient-to-br from-primary/5 via-transparent to-accent/5"></div>
+    <div class="max-w-7xl mx-auto relative z-10 animate-in text-white">
+      <h2 class="text-3xl md:text-5xl font-bold text-center mb-6">
+        Real Results from Real <span class="text-primary">Clients</span>
+      </h2>
+      <p class="text-center text-lg opacity-90 mb-16 max-w-4xl mx-auto">
+          We’ve helped startups and scale-ups across industries generate qualified meetings through our layered outreach system.
+        </p>
+
+      <!-- Client Logos Grid -->
+      <div class="grid grid-cols-2 sm:grid-cols-3 md:grid-cols-4 lg:grid-cols-5 gap-6 mb-16">
+        <div class="logo-card"><img src="https://kata.ai/logo.png" alt="Kata.ai" class="logo-img" /></div>
+        <div class="logo-card"><img src="https://cdn.prod.website-files.com/61344c0cecf1c7b61b6a546b/613455852787a03adb92a286_logo-m-white.png" alt="Kok Bisa?" class="logo-img" /></div>
+        <div class="logo-card"><img src="https://greatdayhr.com/wp-content/uploads/2023/02/gd-original-logo.png" alt="GreatDay HR" class="logo-img" /></div>
+        <div class="logo-card"><img src="https://www.dot.co.id/logo.svg" alt="DOT Indonesia" class="logo-img" /></div>
+        <div class="logo-card"><img src="https://kyrim.co.id/wp-content/uploads/2025/02/Layer_1.svg" alt="Kyrim" class="logo-img" /></div>
+        
+        <div class="logo-card"><img src="https://www.isellercommerce.com/assets/images/logo/iseller-logo@2x.png" alt="iSeller" class="logo-img" /></div>
+        <div class="logo-card"><img src="https://kirim.email/wp-content/uploads/2023/04/ke-logo-light.png" alt="Kirim.Email" class="logo-img" /></div>
+        <div class="logo-card"><img src="https://www.valiantlytix.com/assets/logo-Cgu-r8vE.png" alt="Valiantlytix" class="logo-img" /></div>
+        <div class="logo-card"><img src="https://ultron.ordazzle.com/wp-content/uploads/2021/11/Ordazzle-logo_tagline_v1.2_dark.png" alt="ETP Ordazzle" class="logo-img" /></div>
+        <div class="logo-card"><img src="https://cdn.fastpixel.io/fp/ret_img+v_749e+w_160+h_80+q_glossy+to_webp/i0.wp.com/fair-indonesia.com/wp-content/uploads/2024/11/logo.png?fit=2058%252C1032&ssl=1" alt="Fair Indonesia" class="logo-img" /></div>
+        
+        <div class="logo-card"><img src="https://www.utopiq.co/assets/logo-vector-8bea5a60.svg" alt="Utopiq" class="logo-img" /></div>
+        <div class="logo-card"><img src="https://panggilin.com/assets/panggilin.png" alt="Panggilin" class="logo-img" /></div>
+        <div class="logo-card"><img src="https://media.licdn.com/dms/image/v2/D560BAQEPbLODYpgwUw/company-logo_200_200/B56ZdkL.v5HoAI-/0/1749732554069/idb2b_logo?e=2147483647&v=beta&t=iJMUBqXHePMqUHrTcYQdjPshGulgJbVtMpZMeTxqM48" alt="ID B2B" class="logo-img" /></div>
+        <div class="logo-card"><img src="https://terampil.com/icons/logo-terampil.png" alt="Terampil" class="logo-img" /></div>
+        <div class="logo-card"><img src="https://www.linkederp.com/web/image/website/1/logo/My%20Website?unique=51c1a5a" alt="LinkedERP" class="logo-img" /></div>
+        
+        <div class="logo-card"><img src="https://media.licdn.com/dms/image/v2/C560BAQGNr2XICVt2fw/company-logo_200_200/company-logo_200_200/0/1630641247851/byond_creative_logo?e=2147483647&v=beta&t=aWw_wKMaH55nAOmK2Jj5Ah36UHZ0jZDcqe8DpfD_8Jc" alt="Byond Indonesia" class="logo-img" /></div>
+        <div class="logo-card"><img src="https://sac.id/frontend/images/logo.png" alt="SAC (Semut Api Colony)" class="logo-img" /></div>
+        <div class="logo-card"><img src="https://clycksdigital.com/wp-content/uploads/2024/10/Logo-1024x278.png" alt="Clycks" class="logo-img" /></div>
+        <div class="logo-card"><img src="https://tebarpesona.co.id/wp-content/uploads/2022/12/LogoColorScheme-07.png" alt="Tebar Pesona" class="logo-img" /></div>
+        <div class="logo-card"><img src="https://www.theconversion.com/asset/files/LogoHD.png" alt="The Conversion" class="logo-img" /></div>
+        
+        <div class="logo-card"><img src="https://www.limestones.co.id/assets/img/limestones.png" alt="Limestones" class="logo-img" /></div>
+        <div class="logo-card"><img src="https://liberty-society.com/cdn/shop/files/15_1_9446c79c-9c45-4e9f-b489-979f7365990b_160x@2x.png?v=1650245333" alt="Liberty Society" class="logo-img" /></div>
+        <div class="logo-card"><img src="https://static-cms.pintek.id/production/fe-website/img/icon/pintek-logo.svg" alt="Pintek" class="logo-img" /></div>
+        <div class="logo-card"><img src="https://storage.googleapis.com/lionparcel-web-stg/meta_info/image/8317-1747713372" alt="Lion Parcel" class="logo-img" /></div>
+        <div class="logo-card"><img src="https://cdn-web-2.ruangguru.com/landing-pages/assets/8a6fd960-7456-42b5-97d6-fc4a4c245f9a.png" alt="Schoters" class="logo-img" /></div>
+        
+        <div class="logo-card"><img src="https://www.maxima.id/wp-content/uploads/2024/09/Maxima-Impact-Agency-Logo-1.png" alt="Maxima" class="logo-img" /></div>
+        <div class="logo-card"><img src="https://static.wixstatic.com/media/5cdcb6_27068c396c004557843309312de91a83~mv2.png/v1/fill/w_222,h_100,al_c,q_85,usm_0.66_1.00_0.01,enc_avif,quality_auto/5cdcb6_27068c396c004557843309312de91a83~mv2.png" alt="Koding Next" class="logo-img" /></div>
+        <div class="logo-card"><img src="https://prosigmaka.com/wp-content/uploads/2022/03/prosigmaka-Logo.png" alt="Prosigmaka" class="logo-img" /></div>
+      </div>
+
+      <!-- Case Studies -->
+      <div class="space-y-10">
+        <div class="bg-white/10 backdrop-blur-sm p-8 rounded-2xl border border-primary/20">
+          <div class="flex items-center mb-5">
+            <img src="https://cdn.prod.website-files.com/61344c0cecf1c7b61b6a546b/613455852787a03adb92a286_logo-m-white.png" alt="Kok Bisa?" class="h-12 mr-5" />
+            <div>
+              <h3 class="text-2xl font-bold">Kok Bisa?</h3>
+              <p class="text-primary font-medium">30+ casual talk meetings</p>
+            </div>
+          </div>
+          <p>After implementing a conversation-first approach via LinkedIn DMs, they sparked real B2B conversations—no pushy pitch. Estimated revenue impact: <strong>Rp 100–300 million</strong>.</p>
+        </div>
+
+        <div class="bg-white/10 backdrop-blur-sm p-8 rounded-2xl border border-primary/20">
+          <div class="flex items-center mb-5">
+            <img src="https://www.utopiq.co/assets/logo-vector-8bea5a60.svg" alt="Utopiq" class="h-12 mr-5" />
+            <div>
+              <h3 class="text-2xl font-bold">Utopiq</h3>
+              <p class="text-primary font-medium">17 qualified meetings</p>
+            </div>
+          </div>
+          <p>Once we layered trust-building content + comment strategy, cold emails started landing in inboxes—not spam. All meetings were with decision-makers. Estimated revenue influenced: <strong>Rp 100–250 million</strong>.</p>
+        </div>
+
+        <div class="bg-white/10 backdrop-blur-sm p-8 rounded-2xl border border-primary/20">
+          <div class="flex items-center mb-5">
+            <img src="https://media.licdn.com/dms/image/v2/C560BAQGNr2XICVt2fw/company-logo_200_200/company-logo_200_200/0/1630641247851/byond_creative_logo?e=2147483647&v=beta&t=aWw_wKMaH55nAOmK2Jj5Ah36UHZ0jZDcqe8DpfD_8Jc" alt="Byond" class="h-12 mr-5" />
+            <div>
+              <h3 class="text-2xl font-bold">Byond</h3>
+              <p class="text-primary font-medium">Strategic visibility</p>
+            </div>
+          </div>
+          <p>It didn’t start with a campaign—it started with visibility. One comment on LinkedIn led to a conversation, then an intro. Estimated downstream deal value: <strong>Rp 150–300 million</strong>.</p>
+        </div>
+
+        <div class="bg-white/10 backdrop-blur-sm p-8 rounded-2xl border border-primary/20">
+          <div class="flex items-center mb-5">
+            <img src="https://liberty-society.com/cdn/shop/files/15_1_9446c79c-9c45-4e9f-b489-979f7365990b_160x@2x.png?v=1650245333" alt="Liberty Society" class="h-12 mr-5" />
+            <div>
+              <h3 class="text-2xl font-bold">Liberty Society</h3>
+              <p class="text-primary font-medium">Empathy-led outreach</p>
+            </div>
+          </div>
+          <p>In the crowded sustainability space, hard-pitching doesn’t work. We guided them through a trust-first approach. Result: real conversations with top regional brands. Long-tail potential unlocked.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- CTA -->
+  <section class="py-28 px-6 text-center bg-black text-white relative overflow-hidden">
+    <div class="absolute inset-0 bg-gradient-to-r from-primary/10 to-accent/10"></div>
+    <div class="max-w-3xl mx-auto animate-in relative z-10">
+      <h2 class="text-3xl md:text-5xl font-bold mb-6 leading-tight">
+        Still guessing why your outreach isn’t working?
+      </h2>
+      <p class="text-xl mb-12 opacity-90">Let’s uncover the missing piece.</p>
+      <a href="https://calendly.com/adityarezavahlefy/15min" class="btn-primary inline-block">Let's Talk</a>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer class="py-12 px-6 text-center bg-gray-900 text-white">
+    <img 
+      src="https://cdn.durable.co/blocks/1frRZEieegsJFmALryOcoPJjTQXh5lIF7bYonTP5U18sLZPk5Isn9sn9JJQ3H9b5.png" 
+      alt="Intro+" 
+      class="h-10 mx-auto mb-4 hover-glow" />
+    <p class="text-gray-400">© 2025 Intro+. All rights reserved.</p>
+  </footer>
+
+  <!-- Scroll Animations -->
+  <script>
+    document.addEventListener("DOMContentLoaded", () => {
+      const animateElements = document.querySelectorAll('.animate-in');
+      const observer = new IntersectionObserver((entries) => {
+        entries.forEach(entry => {
+          if (entry.isIntersecting) {
+            entry.target.classList.add('visible');
+          }
+        });
+      }, { threshold: 0.1 });
+
+      animateElements.forEach(el => {
+        observer.observe(el);
+      });
+    });
+  </script>
+
+</body>
+</html>
